@@ -1,0 +1,5 @@
+{
+  "name": "Gemini AI Chat",
+  "description": "A ChatGPT-like AI agent web application using React and Tailwind CSS with integration of the Gemini API. It features a modern, responsive interface with light/dark themes, conversation history, and markdown rendering.",
+  "requestFramePermissions": []
+}
